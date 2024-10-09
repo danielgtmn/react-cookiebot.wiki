@@ -23,7 +23,7 @@ Yarn:
 `yarn add @gietmanic/react-cookiebot`
 
 ## Important !!
-# **You need to Create a account on [cookiebot.com](https://www.cookiebot.com/) and get your `Cookiebot ID` and `Cookiebot Domain Group ID` to use this package.**
+ **You need to Create a account on [cookiebot.com](https://www.cookiebot.com/) and get your `Cookiebot ID` and `Cookiebot Domain Group ID` to use this package.**
 
 **Only Works on Website registerd at Domains in Cookiebot Pannel**
 
